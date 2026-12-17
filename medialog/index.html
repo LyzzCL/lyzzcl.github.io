@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f5f5f5" media="(prefers-color-scheme: light)" />
+    <meta name="description" content="MediaLog: personal Android diary for books, visual novels, games, anime, series and movies." />
+    <link rel="shortcut icon" href="/assets/icons/favicon.ico" type="image/x-icon" />
+    <link rel="canonical" href="https://www.lyzzcl.dev/medialog/" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/desktop.css" media="screen and (min-width: 768px)" />
+    <style>
+      /* MediaLog pages only: reading layout on top of the site's cards. */
+      .page.legal-page { align-items: center; }
+      .legal { width: 100%; max-width: 820px; min-width: 0; display: flex; flex-direction: column; gap: 16px; overflow-wrap: anywhere; }
+      .legal .medialog-logo { width: 64px; height: 64px; display: block; margin: 0 auto 4px; }
+      .legal .medialog-logo path { stroke: var(--primary-color); }
+      .legal .meta { text-align: center; opacity: 0.8; font-size: 0.9rem; }
+      .legal .section-card h3 { text-align: left; margin: 20px 12px 6px; }
+      .legal ul { margin: 0 12px 8px 32px; }
+      .legal li { list-style: disc; line-height: 1.5; margin-bottom: 6px; }
+      .legal a { color: var(--primary-color); }
+      .legal code { font-family: monospace; }
+    </style>
+    <script>
+      document.documentElement.classList.add("is-main-loading");
+    </script>
+    <title>MediaLog</title>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="bg-animation" aria-hidden="true"></div>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/skills">Skills</a>
+      <a href="/portfolio">Portfolio</a>
+    </nav>
+
+    <div class="main-loader" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <main id="main-content" class="page legal-page">
+      <div class="legal">
+        <article class="section-card" aria-label="MediaLog">
+          <svg class="medialog-logo" viewBox="20 20 60 60" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.4" d="M39 25 H61 A2 2 0 0 1 63 27 V74 L50 64 L37 74 V27 A2 2 0 0 1 39 25 Z"/><path stroke-width="2.4" d="M46 37 L46 52 L57.5 44.5 Z"/><path stroke-width="1.9" d="M71.5 27.8 Q73.06 31.44 76.7 33 Q73.06 34.56 71.5 38.2 Q69.94 34.56 66.3 33 Q69.94 31.44 71.5 27.8 Z"/><path stroke-width="1.9" d="M29 57.8 Q30.26 60.74 33.2 62 Q30.26 63.26 29 66.2 Q27.74 63.26 24.8 62 Q27.74 60.74 29 57.8 Z"/></svg>
+          <h2>MediaLog</h2>
+          <p>MediaLog is a personal Android diary for what you read, play and watch: books, visual novels, video games, anime, series and movies. Your library lives on your phone and works offline; searching public catalogs, release alerts, statistics, widgets and backups to a file or your own Google Drive are optional extras.</p>
+          <p>No ads, no analytics, no personal data collected. <a href="/medialog/privacy/">Privacy policy</a>.</p>
+          <h3 lang="es">Español</h3>
+          <p lang="es">MediaLog es un diario personal para Android de lo que lees, juegas y ves: libros, novelas visuales, videojuegos, anime, series y películas. Tu biblioteca vive en tu teléfono y funciona sin conexión; la búsqueda en catálogos públicos, los avisos de estrenos, las estadísticas, los widgets y los respaldos en un archivo o en tu propio Google Drive son opcionales.</p>
+          <p lang="es">Sin anuncios, sin analíticas y sin recoger datos personales. <a href="/medialog/privacy/">Política de privacidad</a>.</p>
+          <p class="meta">© 2026 Lyzz · <a href="mailto:medialog-support@googlegroups.com">medialog-support@googlegroups.com</a></p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="social-footer" aria-label="Social media">
+      <a href="https://discordapp.com/users/348310151486504961" aria-label="Discord">
+        <svg><use href="/assets/icons/sprite.svg#icon-discord"/></svg>
+      </a>
+      <a href="https://www.nexusmods.com/profile/LyzzCL" aria-label="NexusMods">
+        <svg><use href="/assets/icons/sprite.svg#icon-nexusmods"/></svg>
+      </a>
+      <a href="https://github.com/LyzzCL" aria-label="GitHub">
+        <svg><use href="/assets/icons/sprite.svg#icon-github"/></svg>
+      </a>
+      <a href="https://steamcommunity.com/id/zemerith" aria-label="Steam">
+        <svg><use href="/assets/icons/sprite.svg#icon-steam"/></svg>
+      </a>
+      <a href="https://bsky.app/profile/lyzzcl.bsky.social" aria-label="Bluesky">
+        <svg><use href="/assets/icons/sprite.svg#icon-bluesky"/></svg>
+      </a>
+      <a href="https://ko-fi.com/lyzzcl" aria-label="Ko-fi">
+        <svg><use href="/assets/icons/sprite.svg#icon-kofi"/></svg>
+      </a>
+    </footer>
+
+    <script src="/main.js" defer></script>
+</body>
+</html>
