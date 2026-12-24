@@ -53,80 +53,82 @@
         <article class="section-card" lang="en" id="en" aria-label="Privacy policy">
           <svg class="medialog-logo" viewBox="20 20 60 60" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.4" d="M39 25 H61 A2 2 0 0 1 63 27 V74 L50 64 L37 74 V27 A2 2 0 0 1 39 25 Z"/><path stroke-width="2.4" d="M46 37 L46 52 L57.5 44.5 Z"/><path stroke-width="1.9" d="M71.5 27.8 Q73.06 31.44 76.7 33 Q73.06 34.56 71.5 38.2 Q69.94 34.56 66.3 33 Q69.94 31.44 71.5 27.8 Z"/><path stroke-width="1.9" d="M29 57.8 Q30.26 60.74 33.2 62 Q30.26 63.26 29 66.2 Q27.74 63.26 24.8 62 Q27.74 60.74 29 57.8 Z"/></svg>
           <h2>Privacy policy</h2>
-          <p class="meta">MediaLog · Last updated: December 23, 2026 · <a href="#es">Español</a></p>
+          <p class="meta">MediaLog · Last updated: December 24, 2026 · <a href="#es">Español</a></p>
           <p><strong>In short:</strong> your data stays on your phone. MediaLog's developer does not receive, store or sell any of your data; the only exception is the Nuvio and Stremio mailbox, if you turn it on (see below). There are no accounts, ads or analytics.</p>
           <h3>What MediaLog stores</h3>
           <p>The entries you create (titles, progress, ratings, notes, dates), your activity history, cover images and your settings. Everything is stored only in the app's private storage on your phone.</p>
           <h3>Internet connections</h3>
-          <p>Only when you use features that need them:</p>
+          <p>When you use features that need them, and in the background to keep what you already have up to date:</p>
           <ul>
             <li><strong>Search and details:</strong> MediaLog queries public catalogs (AniList, Kitsu, TMDB, RAWG, SteamGridDB, Open Library, VNDB and Wikidata), sending your search text or the work's identifier, and downloads their cover images. Each service has its own privacy policy.</li>
+            <li><strong>In the background:</strong> once a week, on Wi-Fi, MediaLog asks those catalogs for news about the works in your library (episodes, new seasons, scores), sending only their identifiers; once a day it checks releases and news of your favorite people if you turn those alerts on; and it downloads covers that are missing.</li>
             <li><strong>Translation:</strong> the "on the phone" option uses Google's ML Kit, which downloads the language once and translates offline; ML Kit may send Google anonymous usage and performance information. If you choose DeepL with your own key, the synopsis text is sent to DeepL.</li>
             <li><strong>API keys and sign-ins:</strong> keys you enter in Settings and the AniList sign-in are stored only on your phone, used only with their service, and left out of every backup.</li>
           </ul>
           <h3>Connections you can turn on</h3>
           <p>None is on until you set it up in Settings › Connections, and each can be turned off there:</p>
           <ul>
-            <li><strong>AniList:</strong> you sign in on AniList's site. MediaLog sends the status, episodes, dates, rating and favorites of your anime and manga, and your notes only if you turn that on; it also reads your list there. Hidden works are never sent.</li>
-            <li><strong>Steam:</strong> with your own Steam Web API key, MediaLog reads your games, hours played and achievements from Steam, and the store's details of the games you bring in.</li>
-            <li><strong>Letterboxd:</strong> MediaLog reads your public diary feed (letterboxd.com/<em>you</em>/rss). The archive you export from Letterboxd is read on your phone; the file to upload there is made on your phone, and you upload it yourself.</li>
-            <li><strong>Nuvio and Stremio:</strong> a small mailbox run by MediaLog's developer on Cloudflare. When you watch something there, Nuvio or Stremio leaves a note with only the identifier of what you watched (for example <code>tt0898266:9:17</code>), whether you finished or added it, and the time, under a random code made by your phone. Your phone picks the notes up and deletes them; notes nobody picks up are deleted after 30 days. The mailbox doesn't know who you are, but its operator could see the notes waiting and Cloudflare keeps its usual request logs. To match anime, MediaLog also asks the public Anime Kitsu addon which episode is which. Keep your addon link private: anyone with it can leave or read your notes; "Change code" makes a new one.</li>
+            <li><strong>AniList:</strong> you sign in on AniList's site. MediaLog sends the status, episodes, dates, rating and favorites of your anime and manga, and your notes only if you turn that on; it also reads your list there. Hidden works are never sent. You can also bring in anyone's public list by their user name, without signing in.</li>
+            <li><strong>Steam:</strong> with your own Steam Web API key, MediaLog reads from Steam your profile name, your games (Family Sharing ones included), hours played and achievements, and the store's details of the games you bring in. To tell which are visual novels, it sends the games' Steam numbers to VNDB.</li>
+            <li><strong>Letterboxd:</strong> MediaLog reads your public diary feed (letterboxd.com/<em>you</em>/rss). The archive you export from Letterboxd is read on your phone; films in it without a TMDB number are looked up on TMDB by title and year. The file to upload there is made on your phone, and you upload it yourself.</li>
+            <li><strong>Nuvio and Stremio:</strong> a small mailbox run by MediaLog's developer on Cloudflare. When you watch something there, Nuvio or Stremio leaves a note with only the identifier of what you watched (for example <code>tt0898266:9:17</code>), whether you finished it, started it or added it, and the time, under a random code made by your phone. Your phone picks the notes up and deletes them; notes nobody picks up are deleted after 30 days. The mailbox doesn't ask who you are, but like any website it sees the internet address that calls; its operator could see the notes waiting, and Cloudflare keeps its usual request logs (which address called and what it asked for, such as how far into an episode you stopped). To match anime, MediaLog also asks the public Anime Kitsu addon which episode is which. Keep your addon link private: anyone with it can leave or read your notes; "Change code" makes a new one and the old link stops working, as it does when you remove the mailbox.</li>
           </ul>
           <h3>Google Drive (optional)</h3>
-          <p>If you tap "Connect Google Drive", MediaLog asks for access only to its <strong>hidden app data folder</strong> (the <code>drive.appdata</code> scope):</p>
+          <p>If you tap "Connect Google Drive", MediaLog asks for access only to its <strong>hidden app data folder</strong> (the <code>drive.appdata</code> scope), plus your account's email address, only to show which account is connected:</p>
           <ul>
             <li>It stores a single backup file there with your library, history, photos you picked from your gallery and settings. It never includes your API keys.</li>
             <li>MediaLog cannot see or change any other file in your Drive.</li>
             <li>The file goes straight from your phone to your Drive; the developer has no access to it.</li>
-            <li>You can disconnect in Settings, which removes the permission. To delete the backup, open Google Drive on the web, then Settings → Manage apps → MediaLog → Delete hidden app data.</li>
+            <li>You can disconnect in Settings (with internet), which removes the permission. To delete the backup, open Google Drive on the web, then Settings → Manage apps → MediaLog → Delete hidden app data.</li>
           </ul>
           <p>MediaLog's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
           <h3>Other backups</h3>
-          <p>You can export a backup file and keep it wherever you like. Android may also include the app's data in your Google account backup, depending on your phone's settings; your API keys and sign-ins are never included. Exporting your library as a table, a text list or a picture happens on your phone, and it only goes where you share it.</p>
+          <p>You can export a backup file and keep it wherever you like. Android may also include the app's data in your Google account backup, depending on your phone's settings, and copy it when you move to a new phone; your API keys and sign-ins are never included. Exporting your library as a table, a text list or a picture happens on your phone, and it only goes where you share it.</p>
           <h3>Notifications and permissions</h3>
-          <p>Release alerts are created on your phone. MediaLog only asks for permission to show notifications and for internet access.</p>
+          <p>Release alerts are shown by your phone (the daily check is described above). MediaLog only asks for permission to show notifications and, on Android 8 and 9, to save pictures to your gallery when you save one.</p>
           <h3>Children</h3>
-          <p>MediaLog is not directed at children under 13 and collects no data from anyone.</p>
+          <p>MediaLog is not directed at children under 13 and collects no data from anyone beyond what is described here.</p>
           <h3>Changes and contact</h3>
           <p>If this policy changes, this page will be updated with its date. Questions: <a href="mailto:medialog-support@googlegroups.com">medialog-support@googlegroups.com</a>.</p>
         </article>
         <article class="section-card" lang="es" id="es" aria-label="Política de privacidad">
           
           <h2>Política de privacidad</h2>
-          <p class="meta">MediaLog · Última actualización: 23 de diciembre de 2026 · <a href="#en">English</a></p>
+          <p class="meta">MediaLog · Última actualización: 24 de diciembre de 2026 · <a href="#en">English</a></p>
           <p><strong>En resumen:</strong> tus datos se quedan en tu teléfono. La autora de MediaLog no recibe, guarda ni vende ningún dato tuyo; la única excepción es el buzón de Nuvio y Stremio, si lo activas (ver abajo). No hay cuentas, anuncios ni analíticas.</p>
           <h3>Qué datos guarda MediaLog</h3>
           <p>Los registros que creas (títulos, progreso, valoraciones, notas, fechas), tu historial de actividad, las imágenes de portada y tus ajustes. Todo se guarda solo en el almacenamiento privado de la app en tu teléfono.</p>
           <h3>Conexiones a internet</h3>
-          <p>Solo cuando usas funciones que lo necesitan:</p>
+          <p>Cuando usas funciones que lo necesitan, y en segundo plano para tener al día lo que ya tienes:</p>
           <ul>
             <li><strong>Búsquedas y datos de obras:</strong> MediaLog consulta catálogos públicos (AniList, Kitsu, TMDB, RAWG, SteamGridDB, Open Library, VNDB y Wikidata). Se envía el texto que buscas o el identificador de la obra, y se descargan sus portadas. Cada servicio tiene su propia política de privacidad.</li>
+            <li><strong>En segundo plano:</strong> una vez por semana, con Wi-Fi, MediaLog pregunta a esos catálogos por novedades de las obras de tu biblioteca (episodios, temporadas nuevas, puntuaciones), mandando solo sus identificadores; una vez al día revisa estrenos y novedades de tus personas favoritas si activas esos avisos; y descarga las portadas que falten.</li>
             <li><strong>Traducción:</strong> con la opción "en el teléfono" se usa ML Kit de Google, que descarga el idioma una vez y traduce sin conexión; ML Kit puede enviar a Google información anónima de uso y rendimiento. Si eliges DeepL con tu propia clave, el texto de la sinopsis se envía a DeepL.</li>
             <li><strong>Claves de API e inicios de sesión:</strong> las claves que escribes en Ajustes y la sesión de AniList se guardan solo en tu teléfono, se usan únicamente con su servicio y no van en ningún respaldo.</li>
           </ul>
           <h3>Conexiones que puedes activar</h3>
           <p>Ninguna está activa hasta que la configuras en Ajustes › Conexiones, y cada una se puede quitar ahí:</p>
           <ul>
-            <li><strong>AniList:</strong> inicias sesión en el sitio de AniList. MediaLog manda el estado, episodios, fechas, valoración y favoritos de tus animes y mangas, y tus notas solo si lo activas; también lee tu lista de allá. Las obras ocultas nunca se mandan.</li>
-            <li><strong>Steam:</strong> con tu propia clave de la API web de Steam, MediaLog lee de Steam tus juegos, horas jugadas y logros, y los datos de la tienda de los juegos que traes.</li>
-            <li><strong>Letterboxd:</strong> MediaLog lee el feed público de tu diario (letterboxd.com/<em>tú</em>/rss). El archivo que exportas de Letterboxd se lee en tu teléfono; el archivo para subir allá se hace en tu teléfono y lo subes tú.</li>
-            <li><strong>Nuvio y Stremio:</strong> un buzón pequeño que la autora de MediaLog mantiene en Cloudflare. Cuando ves algo ahí, Nuvio o Stremio deja una nota solo con el identificador de lo que viste (por ejemplo <code>tt0898266:9:17</code>), si lo terminaste o lo añadiste, y la hora, bajo un código al azar que hace tu teléfono. Tu teléfono recoge las notas y las borra; las que nadie recoge se borran a los 30 días. El buzón no sabe quién eres, pero quien lo administra podría ver las notas que esperan, y Cloudflare guarda sus registros habituales de las llamadas. Para reconocer animes, MediaLog también pregunta al addon público Anime Kitsu qué episodio es cuál. No compartas tu enlace del addon: quien lo tenga puede dejar o leer tus notas; "Cambiar código" hace uno nuevo.</li>
+            <li><strong>AniList:</strong> inicias sesión en el sitio de AniList. MediaLog manda el estado, episodios, fechas, valoración y favoritos de tus animes y mangas, y tus notas solo si lo activas; también lee tu lista de allá. Las obras ocultas nunca se mandan. También puedes traer la lista pública de cualquiera con su nombre de usuario, sin iniciar sesión.</li>
+            <li><strong>Steam:</strong> con tu propia clave de la API web de Steam, MediaLog lee de Steam tu nombre de perfil, tus juegos (también los de Family Sharing), horas jugadas y logros, y los datos de la tienda de los juegos que traes. Para saber cuáles son novelas visuales, manda a VNDB los números de Steam de tus juegos.</li>
+            <li><strong>Letterboxd:</strong> MediaLog lee el feed público de tu diario (letterboxd.com/<em>tú</em>/rss). El archivo que exportas de Letterboxd se lee en tu teléfono; las películas sin número de TMDB se buscan en TMDB por título y año. El archivo para subir allá se hace en tu teléfono y lo subes tú.</li>
+            <li><strong>Nuvio y Stremio:</strong> un buzón pequeño que la autora de MediaLog mantiene en Cloudflare. Cuando ves algo ahí, Nuvio o Stremio deja una nota solo con el identificador de lo que viste (por ejemplo <code>tt0898266:9:17</code>), si lo terminaste, lo empezaste o lo añadiste, y la hora, bajo un código al azar que hace tu teléfono. Tu teléfono recoge las notas y las borra; las que nadie recoge se borran a los 30 días. El buzón no pregunta quién eres, pero como cualquier sitio web ve la dirección de internet que llama; quien lo administra podría ver las notas que esperan, y Cloudflare guarda sus registros habituales de las llamadas (qué dirección llamó y qué pidió, como en qué punto de un episodio te detuviste). Para reconocer animes, MediaLog también pregunta al addon público Anime Kitsu qué episodio es cuál. No compartas tu enlace del addon: quien lo tenga puede dejar o leer tus notas; "Cambiar código" hace uno nuevo y el enlace viejo deja de funcionar, igual que al quitar el buzón.</li>
           </ul>
           <h3>Google Drive (opcional)</h3>
-          <p>Si pulsas "Conectar Google Drive", MediaLog pide permiso solo para su <strong>carpeta oculta de datos de la app</strong> (permiso <code>drive.appdata</code>):</p>
+          <p>Si pulsas "Conectar Google Drive", MediaLog pide permiso solo para su <strong>carpeta oculta de datos de la app</strong> (permiso <code>drive.appdata</code>), además del correo de tu cuenta, solo para mostrar qué cuenta está conectada:</p>
           <ul>
             <li>Guarda ahí un único archivo de respaldo con tu biblioteca, historial, fotos que elegiste de tu galería y ajustes. Nunca incluye tus claves de API.</li>
             <li>MediaLog no puede ver ni modificar ningún otro archivo de tu Drive.</li>
             <li>El archivo va directamente de tu teléfono a tu Drive. La autora no tiene acceso a él.</li>
-            <li>Puedes desconectarlo en Ajustes, lo que retira el permiso. Para borrar el respaldo, en Google Drive en la web ve a Configuración → Administrar aplicaciones → MediaLog → Eliminar datos ocultos de la aplicación.</li>
+            <li>Puedes desconectarlo en Ajustes (con internet), lo que retira el permiso. Para borrar el respaldo, en Google Drive en la web ve a Configuración → Administrar aplicaciones → MediaLog → Eliminar datos ocultos de la aplicación.</li>
           </ul>
           <p>El uso y la transferencia que hace MediaLog de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
           <h3>Otros respaldos</h3>
-          <p>Puedes exportar un archivo de respaldo y guardarlo donde quieras. Android también puede incluir los datos de la app en la copia de seguridad de tu cuenta de Google, según la configuración de tu teléfono; tus claves de API e inicios de sesión nunca van en ella. Exportar tu biblioteca como tabla, lista en texto o imagen pasa en tu teléfono, y solo llega a donde tú la compartes.</p>
+          <p>Puedes exportar un archivo de respaldo y guardarlo donde quieras. Android también puede incluir los datos de la app en la copia de seguridad de tu cuenta de Google, según la configuración de tu teléfono, y copiarlos cuando pasas a un teléfono nuevo; tus claves de API e inicios de sesión nunca van en ellos. Exportar tu biblioteca como tabla, lista en texto o imagen pasa en tu teléfono, y solo llega a donde tú la compartes.</p>
           <h3>Notificaciones y permisos</h3>
-          <p>Los avisos de estrenos se generan en tu teléfono. MediaLog solo pide permiso para mostrar notificaciones y acceso a internet.</p>
+          <p>Los avisos de estrenos los muestra tu teléfono (la revisión diaria se explica arriba). MediaLog solo pide permiso para mostrar notificaciones y, en Android 8 y 9, para guardar imágenes en tu galería cuando guardas una.</p>
           <h3>Menores</h3>
-          <p>MediaLog no está dirigida a menores de 13 años y no recoge datos de nadie.</p>
+          <p>MediaLog no está dirigida a menores de 13 años y no recoge datos de nadie más allá de lo que se describe aquí.</p>
           <h3>Cambios y contacto</h3>
           <p>Si esta política cambia, se actualizará en esta página con su fecha. Dudas: <a href="mailto:medialog-support@googlegroups.com">medialog-support@googlegroups.com</a>.</p>
         </article>
